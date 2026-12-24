@@ -24,7 +24,7 @@ import type { DeckCardData } from '#decks/ui/lib/types'
 
 import { ContactForm } from '#marketing/ui/components/contact_form'
 
-const SITE_URL = 'https://mtgcardlist.com.br'
+const SITE_URL = 'https://www.mtgcardlist.com.br'
 
 const demoCard = (
   id: number,

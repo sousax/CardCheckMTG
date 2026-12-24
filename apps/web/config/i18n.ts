@@ -2,8 +2,9 @@ import app from '@adonisjs/core/services/app'
 import { defineConfig, formatters, loaders } from '@adonisjs/i18n'
 
 const i18nConfig = defineConfig({
-  defaultLocale: 'en',
-  supportedLocales: ['en', 'fr', 'pt'],
+  defaultLocale: 'pt',
+  // Order matters: without an Accept-Language header (most crawlers) the first one wins.
+  supportedLocales: ['pt', 'en', 'fr'],
   formatter: formatters.icu(),
 
   loaders: [

@@ -4,4 +4,4 @@ Disallow: /settings
 Disallow: /users
 Disallow: /notifications
 
-Sitemap: https://mtgcardlist.com.br/sitemap.xml
+Sitemap: https://www.mtgcardlist.com.br/sitemap.xml
