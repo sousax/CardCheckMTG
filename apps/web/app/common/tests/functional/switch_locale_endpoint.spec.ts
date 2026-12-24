@@ -37,7 +37,7 @@ test.group('Endpoint POST /switch/:locale', (group) => {
       .redirects(0)
 
     response.assertStatus(302)
-    response.assertCookie('user-locale', 'en')
+    response.assertCookie('user-locale', 'pt')
   })
 
   test('sem referer redireciona para /', async ({ client, assert }) => {

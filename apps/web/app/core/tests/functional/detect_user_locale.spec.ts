@@ -1,10 +1,10 @@
 import { test } from '@japa/runner'
 
 test.group('DetectUserLocaleMiddleware', () => {
-  test('sem sinal nenhum, cai no defaultLocale (en)', async ({ client }) => {
+  test('sem sinal nenhum, cai no defaultLocale (pt)', async ({ client }) => {
     const response = await client.get('/')
 
-    response.assertCookie('user-locale', 'en')
+    response.assertCookie('user-locale', 'pt')
   })
 
   test('X-User-Language define o locale quando suportado', async ({ client }) => {
